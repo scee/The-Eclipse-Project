@@ -1,0 +1,103 @@
+IA PERSONAL ASSISTANT PROJECT — TODO
+Created: 2026-05-27 23:10
+
+Context:
+This ToDo starts from the roadmap after the initial project folder organization.
+
+PROJECT STRUCTURE DECIDED EARLIER
+AssistantProject/
+├── core/
+│   ├── brain.py
+│   ├── memory.py
+│   ├── personality.py
+│   └── router.py
+├── skills/
+│   ├── web_search.py
+│   ├── notes.py
+│   └── tasks.py
+├── data/
+│   ├── memory.db
+│   ├── logs/
+│   └── summaries/
+├── prompts/
+│   ├── system_prompt.txt
+│   └── personalities/
+├── main.py
+└── requirements.txt
+
+TODO ROADMAP — STARTING POINT
+
+1. Install the environment
+   - Install Python
+   - Install Ollama
+   - Install VS Code
+   - Install Git
+   - Create the project repo
+   - Create a virtual environment
+   - Install dependencies
+
+2. Run a local model
+   - Try Gemma, Mistral, or Llama through Ollama
+   - Confirm the model can answer locally
+   - Keep this stage simple: local chat only
+
+3. Create main.py
+   - Build the first orchestrator
+   - Flow: user_input -> model -> response
+   - Keep it terminal-based first
+
+4. Add persistent memory
+   - Start with SQLite or JSON
+   - Do not use vector database yet
+   - Goal: assistant remembers useful information between sessions
+
+5. Create memory logic
+   - Decide what should be saved
+   - Decide what should be ignored
+   - Separate conversation history from real memory
+
+6. Add tools/skills
+   - Internet search
+   - Notes
+   - Reminders/tasks
+   - Later: email, calendar, Home Assistant, etc.
+
+7. Add voice later
+   - Only after text assistant is stable
+   - Speech-to-text and text-to-speech come after the core works
+
+FIRST VERSION GOAL — v0.1
+
+Capabilities:
+- Local assistant
+- Terminal chat
+- Basic personality
+- Persistent memory
+- Web search
+- Logs
+- Modular structure
+
+THIS WEEK PLAN
+
+Day 1:
+- Install tools
+- Set up repo
+- Create folders
+
+Day 2:
+- Run local LLM
+
+Day 3:
+- Build terminal chat loop
+
+Day 4:
+- Save conversation history
+
+Day 5:
+- Create basic memory system
+
+Day 6:
+- Create system prompt/personality
+
+Day 7:
+- Clean up and refactor

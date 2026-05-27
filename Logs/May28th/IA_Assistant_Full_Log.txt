@@ -1,0 +1,47 @@
+IA PERSONAL ASSISTANT PROJECT — FULL CONVERSATION LOG
+Created: 2026-05-27 23:10
+
+Logged conversation scope:
+This log captures the planning discussion around the personal AI assistant project.
+
+User vision:
+The user wants an assistant with real multimodality, emotional intelligence, voice tone recognition, autonomy/search, app/domotics integration, and long-term memory/learning. Future ideas include wearables such as Meta glasses, smart watches, and devices around the house to create a Jarvis-like ambient assistant.
+
+Assistant response direction:
+The project should be seen as a personal cognitive system, not a simple chatbot. The assistant should be built by orchestrating existing models, APIs, and modules instead of training everything from scratch.
+
+Vector DB discussion:
+The user asked whether vector databases are mandatory. The answer was no for V1, especially as a single-user assistant. SQLite/JSON or PostgreSQL are enough at first. Vector databases become useful later for semantic memory retrieval across many memories, conversations, documents, voice notes, and files.
+
+Block architecture discussion:
+The user shared a diagram showing a block-based architecture. The response confirmed that this is the correct direction. The assistant should have a core brain/orchestrator plus independent skills such as emotion, vision, hearing/audio, tasks, rules, and memory.
+
+Roadmap discussion:
+A roadmap was proposed with skill requirements:
+- Python
+- APIs
+- Databases
+- Git/GitHub
+- AI/LLM concepts
+- Local inference
+- Prompt engineering
+- Speech systems
+- Memory architecture
+- Vector embeddings
+- Agent systems
+- Emotional intelligence systems
+- Distributed systems
+- Networking
+- Edge AI
+
+Recommended start:
+Build a Minimum Viable Brain:
+- local LLM
+- terminal chat
+- persistent memory
+- basic personality
+- internet search
+- logs
+
+Current request:
+The user asked to save everything after the folder organization as ToDo, help think of a new assistant name, and construct the logs.

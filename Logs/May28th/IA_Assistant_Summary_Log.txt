@@ -1,0 +1,30 @@
+IA PERSONAL ASSISTANT PROJECT — SUMMARY LOG
+Created: 2026-05-27 23:10
+
+Main idea:
+The user wants to build a personal AI assistant, not just a chatbot. The assistant should become a long-term personal system with memory, multimodal abilities, emotional intelligence, internet research, voice tone recognition, app/domotics integration, and future wearable/ambient use.
+
+Core concept:
+The assistant should be built in blocks/modules, not as one giant monolithic system. The LLM is the decision engine/orchestrator, while skills such as vision, audio, memory, search, tasks, and domotics remain independent and replaceable.
+
+Important goals:
+- Multimodal input: image, audio, text, possibly video later
+- Emotional intelligence: detect emotional state from text and voice
+- Tone of voice recognition: analyze prosody, pitch, pauses, confidence, stress
+- Autonomy: search the internet when it does not know something
+- Domotics/apps: email, calendar, notes, Home Assistant, tasks
+- Long-term learning: remember user choices and improve over time
+- Future extension: wearable devices, smart glasses, watches, room devices
+
+Architecture direction:
+- Start with a local-first assistant
+- Use Gemma/Mistral/Llama through Ollama or llama.cpp
+- Begin with SQLite or JSON for memory
+- Add vector DB later if semantic retrieval becomes necessary
+- Build a minimum viable brain first before adding advanced features
+
+Important technical opinion:
+A vector database is not mandatory at the start, especially for a single-user assistant. Structured SQLite/JSON memory is enough for V1. Vector search becomes useful later when memories become large and semantic retrieval matters.
+
+Development philosophy:
+Do not overbuild early. First build the core assistant, then memory, then tools, then voice, then emotional intelligence, then domotics/wearables.

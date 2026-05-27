@@ -1,0 +1,32 @@
+IA PERSONAL ASSISTANT PROJECT — CHANGELOG / DECISIONS
+Created: 2026-05-27 23:10
+
+[Decision] Assistant should not use the professor's HB name.
+Reason:
+HB is connected to the professor's project and the user does not like it.
+
+[Decision] Use a modular/block architecture.
+Reason:
+Easier debugging, easier upgrades, scalable, and compatible with future wearable/domotics expansion.
+
+[Decision] Start local-first.
+Reason:
+Privacy, control, persistent personal memory, and better alignment with a personal assistant vision.
+
+[Decision] Do not start with vector DB.
+Reason:
+For one user, SQLite/JSON is enough in V1. Vector DB can be added in Phase 2.
+
+[Decision] First milestone is v0.1.
+Target:
+Local terminal assistant with basic personality, persistent memory, web search, modular folder structure, and logging.
+
+[Decision] Logging system should exist for the project.
+Required files:
+- Full conversation log
+- Summary log
+- Changelog/decisions/ToDo log
+
+[Change Needed] Choose a new assistant/project name.
+Status:
+Open.
