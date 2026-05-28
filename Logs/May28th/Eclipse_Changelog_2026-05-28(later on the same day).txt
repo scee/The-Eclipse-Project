@@ -1,0 +1,16 @@
+ECLIPSE PROJECT — CHANGELOG
+
+[Milestone]
+Eclipse achieved first successful local inference and conversational interaction.
+
+[Architecture Change]
+Brain logic separated from main.py into core/brain.py.
+
+[Feature Added]
+System prompt personality architecture added through prompts/system_prompt.txt.
+
+[Funny Moment]
+Eclipse unexpectedly switched to German after receiving the input "Yo".
+
+[Improvement]
+System prompt improved conversational consistency and identity stability.

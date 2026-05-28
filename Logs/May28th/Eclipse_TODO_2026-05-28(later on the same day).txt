@@ -1,0 +1,19 @@
+ECLIPSE PROJECT — TODO LOG
+
+COMPLETED TODAY:
+- Created isolated Python virtual environment inside eclipse/
+- Installed Ollama successfully
+- Installed dependencies
+- Downloaded and tested Mistral locally
+- Created first working terminal loop
+- Separated architecture into main.py and core/brain.py
+- Created first system_prompt.txt personality system
+- Connected system prompt to the model pipeline
+- Tested multilingual behavior and personality consistency
+
+NEXT STEPS:
+1. Add conversation history/session memory
+2. Create persistent memory system
+3. Add logging architecture
+4. Create tools/skills modules
+5. Build router/orchestrator logic

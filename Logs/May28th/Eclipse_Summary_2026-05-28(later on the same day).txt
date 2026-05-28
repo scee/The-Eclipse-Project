@@ -1,0 +1,16 @@
+ECLIPSE PROJECT — SUMMARY
+
+Eclipse successfully evolved from a raw local LLM wrapper into the first version of a coherent assistant system.
+
+Major achievements:
+- Local Mistral integration through Ollama
+- Working terminal chat loop
+- Modular architecture foundation
+- Personality/system prompt implementation
+- Stable conversational behavior
+
+Important funny event:
+Eclipse randomly answered in German after the input "Yo", then attempted to justify the behavior afterward.
+
+Next major milestone:
+Conversation memory and contextual continuity.

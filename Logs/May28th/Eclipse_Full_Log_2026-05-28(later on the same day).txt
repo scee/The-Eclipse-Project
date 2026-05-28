@@ -1,0 +1,19 @@
+ECLIPSE PROJECT — FULL LOG
+
+Today's work focused on bootstrapping Eclipse into its first operational prototype.
+
+The project environment was finalized using an isolated Python virtual environment placed directly inside the eclipse/ folder.
+
+Ollama was installed successfully and the Mistral model was downloaded and tested locally.
+
+A first terminal-based interaction loop was implemented in main.py, allowing the user to communicate with Eclipse through the terminal.
+
+The architecture was modularized:
+- main.py became the entry point
+- core/brain.py became responsible for model communication
+
+During testing, Eclipse unexpectedly replied in German after the user wrote "Yo". This became an important discovery regarding multilingual drift and the necessity of strong system prompts.
+
+A dedicated prompts/system_prompt.txt file was created to define Eclipse's identity, communication style, and behavioral rules.
+
+After connecting the system prompt into the inference pipeline, Eclipse became significantly more coherent and stable in personality.
