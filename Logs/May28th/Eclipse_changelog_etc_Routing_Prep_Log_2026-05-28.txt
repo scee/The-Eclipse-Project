@@ -1,0 +1,26 @@
+ECLIPSE PROJECT — ROUTING PREP LOG
+Date: 2026-05-28
+Timestamp: 2026-05-28 21:01
+
+[Milestone] Web Search Skill Successful
+
+What happened:
+- web_search.py was updated to use the new ddgs package:
+  from ddgs import DDGS
+- The /search command was tested successfully through main.py.
+- Test query: /search Post Malone
+- Eclipse returned valid search results with titles, snippets, and URLs.
+- The web search skill is confirmed working before router integration.
+
+Why this matters:
+This confirms Eclipse can now access external information through a skill module, not just respond from the local model.
+
+Status:
+Web search skill is functional for v0.1.
+
+Next objective:
+Build routing logic so Eclipse can decide when to:
+- answer normally
+- call web_search
+- use memory
+- later call other tools
